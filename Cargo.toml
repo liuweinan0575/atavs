@@ -1,0 +1,30 @@
+[package]
+name = "new_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+group = "0.10.0"
+sha2 = "0.9.3"
+byteorder = "1.4.3"
+rand = "0.8.3"
+serde = { version = "^1.0.127", features = ["derive"] }
+kzen-paillier = "0.4.3"
+safe_paillier_rust = "0.1.4"
+num-bigint = "0.4.6"
+
+
+[dependencies.ff]
+version = "0.10"
+default-features = false
+
+[dependencies.bls12_381]
+git="https://github.com/akakou/bls12_381/"
+branch="features/gt_supports"
+default-features=false
+features=["alloc", "group", "pairings", "serde"]
+
+[dependencies.slice_as_array]
+git = "https://github.com/akakou/slice_as_array"
+branch="master"
+default-features=false
